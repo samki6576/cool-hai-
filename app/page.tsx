@@ -22,7 +22,7 @@ export default function Home() {
           <div className="flex items-center justify-between">
             <div>
               <h1 className="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-[#A4193D] to-[#8B1538] bg-clip-text text-transparent">
-                Samra Cool Hai
+                  Cool Hai
               </h1>
               <p className="text-slate-600 dark:text-slate-400 mt-1">Convert images to text-searchable PDFs</p>
             </div>
